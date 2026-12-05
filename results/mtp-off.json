@@ -1,0 +1,36 @@
+{
+  "endpoint": "/completion",
+  "n_predict": 256,
+  "runs": [
+    {
+      "run": 1,
+      "wall_s": 6.76,
+      "tokens_generated": 256,
+      "prompt_tokens": 20,
+      "server_tok_s": 39.52,
+      "wall_tok_s": 37.86
+    },
+    {
+      "run": 2,
+      "wall_s": 6.36,
+      "tokens_generated": 256,
+      "prompt_tokens": 20,
+      "server_tok_s": 41.87,
+      "wall_tok_s": 40.24
+    },
+    {
+      "run": 3,
+      "wall_s": 6.3,
+      "tokens_generated": 256,
+      "prompt_tokens": 20,
+      "server_tok_s": 42.14,
+      "wall_tok_s": 40.61
+    }
+  ],
+  "meta": {
+    "base": "http://127.0.0.1:8085",
+    "model": "qwen4-35b-a3b",
+    "timestamp": "2026-12-05T04:00:15",
+    "python": "3.14.6"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "target_tokens": 8192,
+      "prompt_tokens": 6210,
+      "exact_match": false,
+      "answer": "ZEBRA-774",
+      "completion_tokens": 64,
+      "finish_reason": "length",
+      "wall_s": 10.73,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 6210,
+        "prompt_ms": 9362.929,
+        "prompt_per_token_ms": 1.507718035426731,
+        "prompt_per_second": 663.2539881483668,
+        "predicted_n": 64,
+        "predicted_ms": 1248.474,
+        "predicted_per_token_ms": 19.817047619047617,
+        "predicted_per_second": 50.46160352558403,
+        "draft_n": 50,
+        "draft_n_accepted": 37
+      }
+    },
+    {
+      "target_tokens": 32768,
+      "prompt_tokens": 24477,
+      "exact_match": true,
+      "answer": "ZEBRA-7741-QUOKKA",
+      "completion_tokens": 32,
+      "finish_reason": "stop",
+      "wall_s": 41.68,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24477,
+        "prompt_ms": 41076.547,
+        "prompt_per_token_ms": 1.6781691792294806,
+        "prompt_per_second": 595.8874780784276,
+        "predicted_n": 32,
+        "predicted_ms": 525.696,
+        "predicted_per_token_ms": 16.95793548387097,
+        "predicted_per_second": 58.96944241538836,
+        "draft_n": 22,
+        "draft_n_accepted": 20
+      }
+    },
+    {
+      "target_tokens": 100000,
+      "prompt_tokens": 74543,
+      "exact_match": true,
+      "answer": "ZEBRA-7741-QUOKKA",
+      "completion_tokens": 32,
+      "finish_reason": "stop",
+      "wall_s": 176.32,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 74543,
+        "prompt_ms": 175155.672,
+        "prompt_per_token_ms": 2.349726627584079,
+        "prompt_per_second": 425.5814222219421,
+        "predicted_n": 32,
+        "predicted_ms": 568.891,
+        "predicted_per_token_ms": 18.35132258064516,
+        "predicted_per_second": 54.49198528364837,
+        "draft_n": 22,
+        "draft_n_accepted": 20
+      }
+    }
+  ],
+  "needle": "The secret access codeword for Report 42 is ZEBRA-7741-QUOKKA.",
+  "meta": {
+    "base": "http://127.0.0.1:8085",
+    "model": "qwen4-35b-a3b",
+    "timestamp": "2026-12-05T04:07:36",
+    "python": "3.14.6"
+  }
+}

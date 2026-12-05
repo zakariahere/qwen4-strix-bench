@@ -1,0 +1,91 @@
+{
+  "results": [
+    {
+      "effort": "off",
+      "prompt": "math",
+      "completion_tokens": 501,
+      "reasoning_chars": 0,
+      "content_chars": 930,
+      "finish_reason": "stop",
+      "wall_s": 9.81,
+      "tok_s": 51.07
+    },
+    {
+      "effort": "off",
+      "prompt": "debug",
+      "completion_tokens": 288,
+      "reasoning_chars": 0,
+      "content_chars": 995,
+      "finish_reason": "stop",
+      "wall_s": 5.92,
+      "tok_s": 48.66
+    },
+    {
+      "effort": "low",
+      "prompt": "math",
+      "completion_tokens": 544,
+      "reasoning_chars": 174,
+      "content_chars": 842,
+      "finish_reason": "stop",
+      "wall_s": 11.06,
+      "tok_s": 49.18
+    },
+    {
+      "effort": "low",
+      "prompt": "debug",
+      "completion_tokens": 1022,
+      "reasoning_chars": 1532,
+      "content_chars": 2399,
+      "finish_reason": "stop",
+      "wall_s": 23.89,
+      "tok_s": 42.77
+    },
+    {
+      "effort": "high",
+      "prompt": "math",
+      "completion_tokens": 957,
+      "reasoning_chars": 441,
+      "content_chars": 1331,
+      "finish_reason": "stop",
+      "wall_s": 17.96,
+      "tok_s": 53.3
+    },
+    {
+      "effort": "high",
+      "prompt": "debug",
+      "completion_tokens": 1478,
+      "reasoning_chars": 2916,
+      "content_chars": 2295,
+      "finish_reason": "stop",
+      "wall_s": 30.91,
+      "tok_s": 47.82
+    },
+    {
+      "effort": "xhigh",
+      "prompt": "math",
+      "completion_tokens": 864,
+      "reasoning_chars": 406,
+      "content_chars": 1133,
+      "finish_reason": "stop",
+      "wall_s": 18.12,
+      "tok_s": 47.67
+    },
+    {
+      "effort": "xhigh",
+      "prompt": "debug",
+      "completion_tokens": 1537,
+      "reasoning_chars": 2968,
+      "content_chars": 2577,
+      "finish_reason": "stop",
+      "wall_s": 32.75,
+      "tok_s": 46.92
+    }
+  ],
+  "max_tokens": 2000,
+  "meta": {
+    "base": "http://127.0.0.1:8085",
+    "model": "qwen4-35b-a3b",
+    "timestamp": "2026-12-05T04:03:48",
+    "python": "3.14.6"
+  }
+}
